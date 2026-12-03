@@ -22,7 +22,7 @@ title: StRym
 email: ""
 description: >- # this means to ignore newlines until "baseurl:"
   Site for StRym, the graphical interface for running analysis pipelines on RNA-seq data.
-baseurl: /docs # the subpath of your site, e.g. /blog
+baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: ""
 github_username: elyzk
